@@ -12,6 +12,9 @@
   if (RM) root.classList.add("rm");
 
   let lang = "en";
+  const slideFull = (s) => (lang === "en" && s.fullEn ? s.fullEn : s.full);
+  const slideSm = (s) => (lang === "en" && s.smEn ? s.smEn : s.sm);
+  const showcaseImg = (item) => (lang === "en" && item.imageEn ? item.imageEn : item.image);
   let activeCategory = "all";
   let activeView = "sphere";
   let activeSection = "home";
@@ -1012,7 +1015,7 @@
       .join("");
 
     reelStrip.innerHTML = list
-      .map((p) => `<div class="reel-slide"><img src="${p.slides[0].sm}" alt="" loading="lazy" decoding="async"></div>`)
+      .map((p) => `<div class="reel-slide"><img src="${slideSm(p.slides[0])}" alt="" loading="lazy" decoding="async"></div>`)
       .join("");
 
     $$(".idx-row", idxWrap).forEach((row) => {
@@ -1069,7 +1072,7 @@
         (p) => `
       <button type="button" class="wcard" data-proj="${p.id}" data-cursor="${d.work.cursorLabel}">
         <div class="wcard-img">
-          <img src="${p.slides[0].sm}" alt="${lang === "ar" ? p.titleAr : p.titleEn}" loading="lazy" decoding="async">
+          <img src="${slideSm(p.slides[0])}" alt="${lang === "ar" ? p.titleAr : p.titleEn}" loading="lazy" decoding="async">
         </div>
         <div class="wcard-body">
           <div class="wcard-meta">
@@ -1130,7 +1133,7 @@
       btn.setAttribute("aria-label", lang === "ar" ? entry.project.titleAr : entry.project.titleEn);
 
       const img = document.createElement("img");
-      img.src = entry.slide.sm;
+      img.src = slideSm(entry.slide);
       img.alt = lang === "ar" ? entry.project.titleAr : entry.project.titleEn;
       img.loading = "lazy";
       img.decoding = "async";
@@ -1346,7 +1349,7 @@
 
     const img = $("#lbImg");
     if (img) {
-      img.src = slide.full;
+      img.src = slideFull(slide);
       img.alt = `${lang === "ar" ? p.titleAr : p.titleEn} (${lbSlideIdx + 1})`;
       if (!RM && dir !== 0) {
         img.animate(
@@ -1363,7 +1366,7 @@
       (s) => {
         if (s) {
           const pre = new Image();
-          pre.src = s.full;
+          pre.src = slideFull(s);
         }
       }
     );
@@ -1373,7 +1376,7 @@
       thumbs.innerHTML = p.slides
         .map(
           (s, i) =>
-            `<button type="button" class="lb-thumb${i === lbSlideIdx ? " is-active" : ""}" data-si="${i}" aria-label="Slide ${i + 1}"><img src="${s.sm}" alt=""></button>`
+            `<button type="button" class="lb-thumb${i === lbSlideIdx ? " is-active" : ""}" data-si="${i}" aria-label="Slide ${i + 1}"><img src="${slideSm(s)}" alt=""></button>`
         )
         .join("");
       $$(".lb-thumb", thumbs).forEach((btn) => {
@@ -1724,7 +1727,7 @@
           </div>
           <div class="folder-card">
             <button type="button" class="folder-media" data-open-proj="${item.id}" data-cursor="${d.work.cursorLabel}" aria-label="${lang === "ar" ? item.titleAr : item.titleEn}">
-              <img src="${item.image}" alt="${lang === "ar" ? item.titleAr : item.titleEn}" loading="lazy" decoding="async">
+              <img src="${showcaseImg(item)}" alt="${lang === "ar" ? item.titleAr : item.titleEn}" loading="lazy" decoding="async">
               <span class="folder-metric">${item.metric}</span>
             </button>
             <div class="folder-info">

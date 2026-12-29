@@ -365,7 +365,7 @@ window.SITE_CONTENT = {
       github: "https://github.com/ISlamKhaledAli",
       featuredSlides: [0, 1, 2],
       slides: [
-        { full: "assets/img/work/auraeva/01.webp", sm: "assets/img/work/auraeva/01-sm.webp", ratio: 1.6 },
+        { full: "assets/img/work/auraeva/01.webp", sm: "assets/img/work/auraeva/01-sm.webp", fullEn: "assets/img/work/auraeva/01-en.webp", smEn: "assets/img/work/auraeva/01-en-sm.webp", ratio: 1.333 },
         { full: "assets/img/work/auraeva/02.webp", sm: "assets/img/work/auraeva/02-sm.webp", ratio: 1.778 },
         { full: "assets/img/work/auraeva/03.webp", sm: "assets/img/work/auraeva/03-sm.webp", ratio: 1.778 },
         { full: "assets/img/work/auraeva/04.webp", sm: "assets/img/work/auraeva/04-sm.webp", ratio: 1.778 },
@@ -388,7 +388,7 @@ window.SITE_CONTENT = {
       github: "https://github.com/ISlamKhaledAli",
       featuredSlides: [0, 2, 4, 5],
       slides: [
-        { full: "assets/img/work/nabda/01.webp", sm: "assets/img/work/nabda/01-sm.webp", ratio: 1.6 },
+        { full: "assets/img/work/nabda/01.webp", sm: "assets/img/work/nabda/01-sm.webp", fullEn: "assets/img/work/nabda/01-en.webp", smEn: "assets/img/work/nabda/01-en-sm.webp", ratio: 1.333 },
         { full: "assets/img/work/nabda/02.webp", sm: "assets/img/work/nabda/02-sm.webp", ratio: 1.6 },
         { full: "assets/img/work/nabda/03.webp", sm: "assets/img/work/nabda/03-sm.webp", ratio: 1.6 },
         { full: "assets/img/work/nabda/04.webp", sm: "assets/img/work/nabda/04-sm.webp", ratio: 1.6 },
@@ -415,7 +415,7 @@ window.SITE_CONTENT = {
       github: "https://github.com/ISlamKhaledAli",
       featuredSlides: [0, 1, 2, 3],
       slides: [
-        { full: "assets/img/work/rafiq/01.webp", sm: "assets/img/work/rafiq/01-sm.webp", ratio: 1.6 },
+        { full: "assets/img/work/rafiq/01.webp", sm: "assets/img/work/rafiq/01-sm.webp", fullEn: "assets/img/work/rafiq/01-en.webp", smEn: "assets/img/work/rafiq/01-en-sm.webp", ratio: 1.333 },
         { full: "assets/img/work/rafiq/02.webp", sm: "assets/img/work/rafiq/02-sm.webp", ratio: 1.78 },
         { full: "assets/img/work/rafiq/03.webp", sm: "assets/img/work/rafiq/03-sm.webp", ratio: 1.793 },
         { full: "assets/img/work/rafiq/04.webp", sm: "assets/img/work/rafiq/04-sm.webp", ratio: 1.793 },
@@ -439,7 +439,7 @@ window.SITE_CONTENT = {
       github: "https://github.com/ISlamKhaledAli/fashion-store",
       featuredSlides: [0, 1],
       slides: [
-        { full: "assets/img/work/curator/01.webp", sm: "assets/img/work/curator/01-sm.webp", ratio: 1.664 },
+        { full: "assets/img/work/curator/01.webp", sm: "assets/img/work/curator/01-sm.webp", fullEn: "assets/img/work/curator/01-en.webp", smEn: "assets/img/work/curator/01-en-sm.webp", ratio: 1.333 },
         { full: "assets/img/work/curator/02.webp", sm: "assets/img/work/curator/02-sm.webp", ratio: 1.333 }
       ]
     },
@@ -459,7 +459,7 @@ window.SITE_CONTENT = {
       github: "https://github.com/ISlamKhaledAli",
       featuredSlides: [0, 1, 2],
       slides: [
-        { full: "assets/img/work/dawaya/01.webp", sm: "assets/img/work/dawaya/01-sm.webp", ratio: 1.6 },
+        { full: "assets/img/work/dawaya/01.webp", sm: "assets/img/work/dawaya/01-sm.webp", fullEn: "assets/img/work/dawaya/01-en.webp", smEn: "assets/img/work/dawaya/01-en-sm.webp", ratio: 1.333 },
         { full: "assets/img/work/dawaya/02.webp", sm: "assets/img/work/dawaya/02-sm.webp", ratio: 1.778 },
         { full: "assets/img/work/dawaya/03.webp", sm: "assets/img/work/dawaya/03-sm.webp", ratio: 1.778 },
         { full: "assets/img/work/dawaya/04.webp", sm: "assets/img/work/dawaya/04-sm.webp", ratio: 1.778 }
@@ -481,7 +481,7 @@ window.SITE_CONTENT = {
       github: "https://github.com/ISlamKhaledAli/TRNDK",
       featuredSlides: [0, 1, 2],
       slides: [
-        { full: "assets/img/work/trndk/01.webp", sm: "assets/img/work/trndk/01-sm.webp", ratio: 1.6 },
+        { full: "assets/img/work/trndk/01.webp", sm: "assets/img/work/trndk/01-sm.webp", fullEn: "assets/img/work/trndk/01-en.webp", smEn: "assets/img/work/trndk/01-en-sm.webp", ratio: 1.333 },
         { full: "assets/img/work/trndk/02.webp", sm: "assets/img/work/trndk/02-sm.webp", ratio: 1.778 },
         { full: "assets/img/work/trndk/03.webp", sm: "assets/img/work/trndk/03-sm.webp", ratio: 1.778 },
         { full: "assets/img/work/trndk/04.webp", sm: "assets/img/work/trndk/04-sm.webp", ratio: 1.664 }
@@ -503,7 +503,7 @@ window.SITE_CONTENT = {
       github: "https://github.com/ISlamKhaledAli",
       featuredSlides: [0, 1],
       slides: [
-        { full: "assets/img/work/tawzea/01.webp", sm: "assets/img/work/tawzea/01-sm.webp", ratio: 1.778 },
+        { full: "assets/img/work/tawzea/01.webp", sm: "assets/img/work/tawzea/01-sm.webp", fullEn: "assets/img/work/tawzea/01-en.webp", smEn: "assets/img/work/tawzea/01-en-sm.webp", ratio: 1.333 },
         { full: "assets/img/work/tawzea/02.webp", sm: "assets/img/work/tawzea/02-sm.webp", ratio: 1.333 }
       ]
     },
@@ -523,7 +523,7 @@ window.SITE_CONTENT = {
       github: "https://github.com/ISlamKhaledAli",
       featuredSlides: [0, 1],
       slides: [
-        { full: "assets/img/work/salla/01.webp", sm: "assets/img/work/salla/01-sm.webp", ratio: 1.778 },
+        { full: "assets/img/work/salla/01.webp", sm: "assets/img/work/salla/01-sm.webp", fullEn: "assets/img/work/salla/01-en.webp", smEn: "assets/img/work/salla/01-en-sm.webp", ratio: 1.333 },
         { full: "assets/img/work/salla/02.webp", sm: "assets/img/work/salla/02-sm.webp", ratio: 1.664 },
         { full: "assets/img/work/salla/03.webp", sm: "assets/img/work/salla/03-sm.webp", ratio: 1.333 }
       ]
@@ -670,6 +670,7 @@ window.SITE_CONTENT = {
       descAr: "منصة SaaS طبية تجمع التنبؤ القابل للتفسير (XGBoost + SHAP) مع محرك توصيات بروتوكولات علاجية مبني على Qdrant RAG وأدلة ESHRE/ASRM، مع تشفير أسماء المرضى وعزل العيادات.",
       descEn: "Multi-tenant fertility platform combining calibrated XGBoost + real-time SHAP attribution with offline-indexed Qdrant RAG clinical guidelines and encrypted patient privacy.",
       image: "assets/img/work/auraeva/01.webp",
+      imageEn: "assets/img/work/auraeva/01-en.webp",
       metric: "SHAP + QDRANT RAG",
       highlightsAr: ["تحليل SHAP لحظي يفسّر كل عامل مؤثّر في التنبؤ", "توصيات علاجية موثّقة بمصادر ESHRE و ASRM بدون هلوسة", "بوابة متعددة العيادات مع اشتراكات Stripe وحصص استخدام"],
       highlightsEn: ["Real-time SHAP attribution explaining every clinical factor", "Citation-grounded ESHRE/ASRM protocol synthesis via Qdrant", "Multi-tenant clinic portal with Stripe plans & quotas"],
@@ -685,6 +686,7 @@ window.SITE_CONTENT = {
       descAr: "منصة ثنائية اللغة (عربي RTL / إنجليزي LTR) بـ .NET 10 و SignalR للمزامنة اللحظية بين الاستقبال والطبيب، تضم السجل الطبي للمريض، الروشتات، والإقفال المالي اليومي.",
       descEn: "Bilingual RTL/LTR clinic operating system built on .NET 10 Vertical Slice, SignalR real-time queues, Master-Detail EHR, financial closings, and a 6-module Super Admin console.",
       image: "assets/img/work/nabda/01.webp",
+      imageEn: "assets/img/work/nabda/01-en.webp",
       metric: ".NET 10 + SIGNALR",
       highlightsAr: ["جدول مواعيد لحظي متزامن بالثانية عبر SignalR", "سجل طبي متكامل بتنبيهات الحساسية والأمراض المزمنة", "لوحة سوبر أدمن تتحكم في 6 وحدات مستقلة لكل عيادة"],
       highlightsEn: ["Live SignalR appointment sync between reception and doctors", "Master-Detail EHR with allergy alerts & prescription catalog", "Super Admin console toggling 6 independent clinic modules"],
@@ -700,6 +702,7 @@ window.SITE_CONTENT = {
       descAr: "16 شاشة عربية بـ React 19 داخل مضيف سطح مكتب C#/.NET لـ Windows 7–11 مع معاملات SQLite WAL الذرية، 66 ترحيل بيانات آمن، وحاسبة أرباح وربط الباركود والطابعات.",
       descEn: "16-screen React 19 + TypeScript interface inside a C#/.NET desktop host backed by atomic SQLite WAL transactions, 66 rollback-safe migrations, and hardware bridges.",
       image: "assets/img/work/rafiq/01.webp",
+      imageEn: "assets/img/work/rafiq/01-en.webp",
       metric: "2,863 PASSING TESTS",
       highlightsAr: ["عمل محلي 100% بدون إنترنت مع SQLite WAL و66 ترحيلاً آمناً", "2,355 اختبار واجهة + 508 اختبارات NUnit لسلامة الحسابات", "شاشة كاشير سريعة، جرد لحظي، وحسابات عملاء الآجل"],
       highlightsEn: ["100% offline-first atomic SQLite WAL with 66 safe migrations", "2,355 frontend + 508 NUnit automated tests safeguarding sales", "Barcode checkout, instant margin calculator, and credit ledger"],
@@ -715,6 +718,7 @@ window.SITE_CONTENT = {
       descAr: "متجر أزياء متكامل ولوحة إدارة بـ Next.js و Express و Prisma و PostgreSQL، يجمع الدفع عبر Stripe مع مساعد تسوّق ومقاسات ذكي ثنائي اللغة عبر OpenRouter.",
       descEn: "Production fashion commerce suite powered by Next.js, TypeScript, Express, Prisma, PostgreSQL, Stripe Checkout, and a bilingual OpenRouter AI shopping & size advisor.",
       image: "assets/img/work/curator/01.webp",
+      imageEn: "assets/img/work/curator/01-en.webp",
       metric: "STRIPE + OPENROUTER AI",
       highlightsAr: ["مساعد ذكاء اصطناعي ثنائي اللغة لاختيار المقاسات والتنسيق", "أدوات إدارة ذكية لكتابة وصف المنتجات وتحليل المبيعات", "دفع آمن عبر Stripe وإدارة وسائط Cloudinary ومصادقة JWT"],
       highlightsEn: ["Bilingual AI shopping & size-guidance assistant for shoppers", "LLM-powered admin tools for product copy & store analytics", "Stripe Checkout, Cloudinary media pipeline, and JWT auth"],
