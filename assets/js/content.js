@@ -12,7 +12,8 @@ window.SITE_CONTENT = {
     whatsapp: "",
     linkedin: "",
     github: "https://github.com/ISlamKhaledAli",
-    cvUrl: "assets/Islam-Khaled-CV.pdf"
+    upwork: "https://www.upwork.com/freelancers/~0125ce5591db5a83bd",
+    cvUrl: ""
   },
 
   i18n: {
@@ -35,7 +36,7 @@ window.SITE_CONTENT = {
         role: "AI, n8n & Full-Stack Software Engineer",
         tagline: "أبني منصات SaaS عالية الأداء، وكلاء ذكاء اصطناعي وأتمتة n8n، وتطبيقات ويب جاهزة للإنتاج والتوسّع.",
         ctaPrimary: "استكشف أعمالي",
-        ctaSecondary: "السيرة الذاتية",
+        ctaSecondary: "حسابي على Upwork",
         ctaContact: "تواصل معي",
         scroll: "Scroll"
       },
@@ -111,9 +112,9 @@ window.SITE_CONTENT = {
         pill: "المسار الهندسي والشهادات الموثّقة"
       },
       contact: {
-        title: "عندك فكرة أو نظام عاوز تبنيه أو تؤتمته؟",
-        desc: "استكشف المشاريع المنجزة ونظام الأتمتة بالأسفل — ووسائل التواصل المباشر هتتفعل قريباً.",
-        pausedNote: "وسائل التواصل المباشر مخفية مؤقتاً",
+        title: "عندك فكرة أو نظام عاوز تبنيه أو تؤتمته؟ خلّينا نبدأ.",
+        desc: "ابعتلي تفاصيل مشروعك مباشرة عبر حسابي على Upwork للبدء بأمان واحترافية.",
+        upworkBtn: "تواصل عبر Upwork",
         whatsappBtn: "راسلني على واتساب",
         briefBtn: "أرسل تفاصيل مشروعك",
         copyEmail: "نسخ البريد الإلكتروني",
@@ -166,7 +167,7 @@ window.SITE_CONTENT = {
         role: "AI, n8n & Full-Stack Software Engineer",
         tagline: "I engineer production SaaS platforms, n8n AI automation workflows, and fast bilingual web applications built to scale.",
         ctaPrimary: "Explore My Work",
-        ctaSecondary: "Download CV",
+        ctaSecondary: "Upwork Profile",
         ctaContact: "Let's Talk",
         scroll: "Scroll"
       },
@@ -242,9 +243,9 @@ window.SITE_CONTENT = {
         pill: "Experience, Education & Certifications"
       },
       contact: {
-        title: "Have a product or workflow to build or automate?",
-        desc: "Explore the shipped systems and live automation flow above — direct contact channels will be re-enabled shortly.",
-        pausedNote: "Direct contact channels temporarily hidden",
+        title: "Have a product or workflow to build or automate? Let's start.",
+        desc: "Reach out directly through my Upwork profile to discuss your scope and timeline.",
+        upworkBtn: "Hire on Upwork",
         whatsappBtn: "Message on WhatsApp",
         briefBtn: "Send Project Brief",
         copyEmail: "Copy Email",

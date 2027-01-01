@@ -23,9 +23,9 @@
 
   <script>document.documentElement.classList.add('js');</script>
 
-  <link rel="stylesheet" href="assets/css/tokens.css?v=2027h">
-  <link rel="stylesheet" href="assets/css/base.css?v=2027h">
-  <link rel="stylesheet" href="assets/css/style.css?v=2027h">
+  <link rel="stylesheet" href="assets/css/tokens.css?v=2027i">
+  <link rel="stylesheet" href="assets/css/base.css?v=2027i">
+  <link rel="stylesheet" href="assets/css/style.css?v=2027i">
 
   <noscript>
     <style>
@@ -76,6 +76,9 @@
       </symbol>
       <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/>
+      </symbol>
+      <symbol id="i-upwork" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 11c-1.5 0-2.8-.7-3.6-1.8l-.6 2.8-.8 3.6c-.4 1.9-1.7 3.4-3.7 3.4-2.1 0-3.8-1.6-3.8-3.8V7h2v8.2c0 1 .8 1.8 1.8 1.8s1.7-.7 1.9-1.7l1.2-5.7C11.3 8.1 10.6 7 10.6 7H13s.6 1.2 1.3 2.1c.6-1.3 1.9-2.1 3.7-2.1 2.2 0 4 1.8 4 4s-1.8 4-4 4z"/>
       </symbol>
       <symbol id="i-github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
@@ -333,9 +336,9 @@
               <span data-i18n="hero.ctaPrimary">استكشف أعمالي</span>
               <svg class="ico ico-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
-            <a href="assets/Islam-Khaled-CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost magnetic">
-              <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
-              <span data-i18n="hero.ctaSecondary">السيرة الذاتية</span>
+            <a href="https://www.upwork.com/freelancers/~0125ce5591db5a83bd" target="_blank" rel="noopener noreferrer" class="btn btn-ghost magnetic">
+              <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
+              <span data-i18n="hero.ctaSecondary">حسابي على Upwork</span>
             </a>
           </div>
         </div>
@@ -654,13 +657,13 @@
               </div>
             </dl>
             <div class="status-actions">
-              <a href="#work" class="btn btn-primary status-btn">
-                <span data-i18n="hero.ctaPrimary">استكشف أعمالي</span>
+              <a href="https://www.upwork.com/freelancers/~0125ce5591db5a83bd" target="_blank" rel="noopener noreferrer" class="btn btn-primary status-btn">
+                <span data-i18n="contact.upworkBtn">تواصل عبر Upwork</span>
                 <svg class="ico ico-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
               </a>
-              <a href="assets/Islam-Khaled-CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost status-btn">
-                <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
-                <span data-i18n="hero.ctaSecondary">السيرة الذاتية</span>
+              <a href="#work" class="btn btn-ghost status-btn">
+                <span data-i18n="hero.ctaPrimary">استكشف أعمالي</span>
+                <svg class="ico ico-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
               </a>
             </div>
           </aside>
@@ -679,17 +682,16 @@
         <p class="contact-desc" data-i18n="contact.desc"></p>
 
         <div class="contact-primary-row">
-          <div class="sec-pill contact-note-pill" data-i18n="contact.pausedNote">وسائل التواصل المباشر مخفية مؤقتاً</div>
+          <a href="https://www.upwork.com/freelancers/~0125ce5591db5a83bd" target="_blank" rel="noopener noreferrer" class="btn btn-primary magnetic">
+            <span data-i18n="contact.upworkBtn">تواصل عبر Upwork</span>
+            <svg class="ico ico-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
         </div>
 
         <div class="contact-links">
           <a href="https://github.com/ISlamKhaledAli" target="_blank" rel="noopener noreferrer" class="chip-btn">
             <svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>
             <span>GitHub</span>
-          </a>
-          <a href="assets/Islam-Khaled-CV.pdf" target="_blank" rel="noopener noreferrer" class="chip-btn">
-            <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
-            <span data-i18n="contact.cvBtn">تحميل السيرة الذاتية PDF</span>
           </a>
         </div>
       </div>
@@ -815,7 +817,7 @@
   <!-- Top-Center Non-Blocking Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="assets/js/content.js?v=2027h" defer></script>
-  <script src="assets/js/main.js?v=2027h" defer></script>
+  <script src="assets/js/content.js?v=2027i" defer></script>
+  <script src="assets/js/main.js?v=2027i" defer></script>
 </body>
 </html>

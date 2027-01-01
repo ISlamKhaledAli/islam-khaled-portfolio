@@ -1674,8 +1674,8 @@
           : "• 34+ public GitHub repositories\n• 2,863 passing automated tests in Rafiq POS\n• 66 rollback-safe SQLite WAL migrations\n• AurumQuant V3 OOS Profit Factor 1.17→1.43, MaxDD 20.39%→9.31%\n• Verified HackerRank React & Problem Solving credentials",
       hire:
         lang === "ar"
-          ? "متاح للمشاريع والوظائف عن بُعد أو في القاهرة.\nوسائل التواصل المباشر مخفية مؤقتاً — راجع المشاريع والسيرة الذاتية."
-          : "Available for Remote & Cairo roles.\nDirect contact details are temporarily hidden — see Projects & CV."
+          ? "متاح للمشاريع والوظائف عن بُعد أو في القاهرة.\nتواصل عبر Upwork:\nhttps://www.upwork.com/freelancers/~0125ce5591db5a83bd"
+          : "Available for Remote & Cairo roles.\nHire on Upwork:\nhttps://www.upwork.com/freelancers/~0125ce5591db5a83bd"
     };
     return responses[cmd] || null;
   }
@@ -1891,11 +1891,11 @@
             }
           },
           {
-            label: d.contact.cvBtn,
-            sub: "PDF",
+            label: d.contact.upworkBtn,
+            sub: "Upwork",
             run: () => {
               closeModal("cmdModal");
-              window.open(C.owner.cvUrl, "_blank", "noopener,noreferrer");
+              window.open(C.owner.upwork, "_blank", "noopener,noreferrer");
             }
           }
         ]
