@@ -775,7 +775,7 @@
           <h3 class="srv-title">${lang === "ar" ? s.titleAr : s.titleEn}</h3>
           <p class="srv-sub">${s.sub}</p>
           <p class="srv-desc">${lang === "ar" ? s.descAr : s.descEn}</p>
-          <a href="${C.owner.whatsapp}?text=${encodeURIComponent(lang === "ar" ? `مرحبًا إسلام، أود الاستفسار عن خدمة: ${s.titleAr}` : `Hi Islam, I'd like to discuss: ${s.titleEn}`)}" target="_blank" rel="noopener noreferrer" class="srv-link">
+          <a href="#work" class="srv-link">
             <span>${d.services.cta}</span>
             <svg class="ico ico-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
           </a>
@@ -817,36 +817,19 @@
     n8nTimerIds.forEach((id) => clearTimeout(id));
     n8nTimerIds = [];
     $$(".n8n-node").forEach((n) => n.classList.remove("is-executing"));
-    $$("#n8nTrace .trace-step").forEach((s) => s.classList.remove("is-now", "is-done"));
-    $("#n8nRunBtn")?.classList.remove("is-running");
   }
 
-  function setN8nStatus(text) {
-    const el = $("#n8nStatusTxt");
-    if (el) el.textContent = text;
-  }
-
-  function setTraceStep(stepIdx) {
-    $$("#n8nTrace .trace-step").forEach((s) => {
-      const n = parseInt(s.dataset.step || "0", 10);
-      s.classList.toggle("is-done", n < stepIdx);
-      s.classList.toggle("is-now", n === stepIdx);
-    });
-  }
-
-  function runN8nSimulation(manual = false) {
-    if (RM && !manual) return;
+  function runN8nSimulation() {
+    if (RM) return;
     clearN8nExecution();
     const preset = C.automation.cases.find((c) => c.id === activeAutoCase) || C.automation.cases[0];
     const activeSet = new Set(preset.activeNodes);
-    const runBtn = $("#n8nRunBtn");
-    if (runBtn) runBtn.classList.add("is-running");
 
     const stages = [
-      { step: 1, ms: 0, label: "1/4 TRIGGER", ids: ["trigger"] },
-      { step: 2, ms: 520, label: "2/4 AGENT", ids: ["agent", "llm", "memory", "tools"].filter((id) => activeSet.has(id)) },
-      { step: 3, ms: 1180, label: "3/4 ROUTER", ids: ["router"] },
-      { step: 4, ms: 1680, label: "4/4 OUTPUT", ids: ["crm", "reply", "erp"].filter((id) => activeSet.has(id)) }
+      { ms: 0, ids: ["trigger"] },
+      { ms: 520, ids: ["agent", "llm", "memory", "tools"].filter((id) => activeSet.has(id)) },
+      { ms: 1180, ids: ["router"] },
+      { ms: 1680, ids: ["crm", "reply", "erp"].filter((id) => activeSet.has(id)) }
     ];
 
     stages.forEach((st) => {
@@ -856,12 +839,6 @@
           st.ids.forEach((id) => {
             $(`.n8n-node[data-node-id="${id}"]`)?.classList.add("is-executing");
           });
-          setTraceStep(st.step);
-          setN8nStatus(st.label);
-          if (!n8nHovering) {
-            const focusNode = C.automation.nodes.find((n) => n.id === st.ids[0]);
-            if (focusNode) showN8nTooltip(focusNode);
-          }
         }, st.ms)
       );
     });
@@ -869,12 +846,6 @@
     n8nTimerIds.push(
       setTimeout(() => {
         $$(".n8n-node").forEach((n) => n.classList.remove("is-executing"));
-        $$("#n8nTrace .trace-step").forEach((s) => {
-          s.classList.remove("is-now");
-          s.classList.add("is-done");
-        });
-        runBtn?.classList.remove("is-running");
-        setN8nStatus(manual ? "OK · 842ms" : "LIVE");
       }, 2280)
     );
   }
@@ -990,12 +961,11 @@
     if (!n8nBound && canvas) {
       n8nBound = true;
       bindSpotlights(".n8n-canvas", document);
-      $("#n8nRunBtn")?.addEventListener("click", () => runN8nSimulation(true));
 
       const io = new IntersectionObserver(
         (entries) => {
           n8nVisible = entries[0]?.isIntersecting ?? false;
-          if (n8nVisible && !RM) runN8nSimulation(false);
+          if (n8nVisible && !RM) runN8nSimulation();
         },
         { threshold: 0.2 }
       );
@@ -1004,9 +974,9 @@
       if (!RM) {
         n8nAutoInterval = setInterval(() => {
           if (n8nVisible && !n8nHovering && !document.hidden) {
-            runN8nSimulation(false);
+            runN8nSimulation();
           }
-        }, 4600);
+        }, 4000);
       }
     }
 
@@ -1704,8 +1674,8 @@
           : "• 34+ public GitHub repositories\n• 2,863 passing automated tests in Rafiq POS\n• 66 rollback-safe SQLite WAL migrations\n• AurumQuant V3 OOS Profit Factor 1.17→1.43, MaxDD 20.39%→9.31%\n• Verified HackerRank React & Problem Solving credentials",
       hire:
         lang === "ar"
-          ? "متاح فوراً للعمل عن بُعد أو في القاهرة.\nWhatsApp: +20 109 778 2965\nEmail: khaledislam9003@gmail.com"
-          : "Immediately available for Remote & Cairo roles.\nWhatsApp: +20 109 778 2965\nEmail: khaledislam9003@gmail.com"
+          ? "متاح للمشاريع والوظائف عن بُعد أو في القاهرة.\nوسائل التواصل المباشر مخفية مؤقتاً — راجع المشاريع والسيرة الذاتية."
+          : "Available for Remote & Cairo roles.\nDirect contact details are temporarily hidden — see Projects & CV."
     };
     return responses[cmd] || null;
   }
@@ -1844,66 +1814,7 @@
       infoBtn.setAttribute("aria-expanded", String(open));
     });
 
-    $("#copyEmailBtn")?.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(C.owner.email);
-      } catch {
-        const ta = document.createElement("textarea");
-        ta.value = C.owner.email;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand("copy");
-        ta.remove();
-      }
-      const lbl = $("#copyEmailLabel");
-      if (lbl) lbl.textContent = getDict().contact.copiedEmail;
-      showToast(`${getDict().contact.copiedEmail}: ${C.owner.email}`);
-      setTimeout(() => {
-        if (lbl) lbl.textContent = getDict().contact.copyEmail;
-      }, 2200);
-    });
-
-    $("#openBriefBtn")?.addEventListener("click", (e) => {
-      lastFocusedEl = e.currentTarget;
-      populateBriefTypes();
-      $("#briefErr").hidden = true;
-      $("#briefModal").hidden = false;
-      root.classList.add("lock");
-      $("#briefName")?.focus();
-    });
-
-    const handleBriefSubmit = (channel) => {
-      const name = ($("#briefName")?.value || "").trim();
-      const type = $("#briefType")?.value || "";
-      const details = ($("#briefDetails")?.value || "").trim();
-      const err = $("#briefErr");
-      if (!name || !details) {
-        if (err) {
-          err.textContent = getDict().modalBrief.errRequired;
-          err.hidden = false;
-        }
-        return;
-      }
-      if (err) err.hidden = true;
-
-      const msg =
-        lang === "ar"
-          ? `مرحبًا إسلام،\nالاسم: ${name}\nنوع المشروع: ${type}\nالتفاصيل: ${details}`
-          : `Hi Islam,\nName: ${name}\nProject Type: ${type}\nDetails: ${details}`;
-
-      if (channel === "mail") {
-        window.location.href = `mailto:${C.owner.email}?subject=${encodeURIComponent(`${type} | ${name}`)}&body=${encodeURIComponent(msg)}`;
-      } else {
-        window.open(`${C.owner.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
-      }
-      closeModal("briefModal");
-    };
-
-    $("#briefForm")?.addEventListener("submit", (e) => {
-      e.preventDefault();
-      handleBriefSubmit("wa");
-    });
-    $("#briefMailBtn")?.addEventListener("click", () => handleBriefSubmit("mail"));
+    // Direct contact handlers paused temporarily while contact links are hidden
 
     const openCmd = () => {
       const modal = $("#cmdModal");
@@ -1985,14 +1896,6 @@
             run: () => {
               closeModal("cmdModal");
               window.open(C.owner.cvUrl, "_blank", "noopener,noreferrer");
-            }
-          },
-          {
-            label: d.contact.copyEmail,
-            sub: C.owner.email,
-            run: () => {
-              closeModal("cmdModal");
-              $("#copyEmailBtn")?.click();
             }
           }
         ]

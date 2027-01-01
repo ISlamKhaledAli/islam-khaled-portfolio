@@ -7,10 +7,10 @@ window.SITE_CONTENT = {
     roleEn: "AI, n8n & Full-Stack Software Engineer",
     locationAr: "مدينة نصر، القاهرة، مصر",
     locationEn: "Nasr City, Cairo, Egypt",
-    email: "khaledislam9003@gmail.com",
-    phone: "+201097782965",
-    whatsapp: "https://wa.me/201097782965",
-    linkedin: "https://www.linkedin.com/in/islam-khaled-36985a338/",
+    email: "",
+    phone: "",
+    whatsapp: "",
+    linkedin: "",
     github: "https://github.com/ISlamKhaledAli",
     cvUrl: "assets/Islam-Khaled-CV.pdf"
   },
@@ -57,7 +57,7 @@ window.SITE_CONTENT = {
       },
       services: {
         pill: "الخدمات اللي بقدّمها",
-        cta: "اطلب الخدمة"
+        cta: "استعراض المشاريع"
       },
       auto: {
         pill: "وكلاء ذكاء اصطناعي وأتمتة n8n",
@@ -65,8 +65,7 @@ window.SITE_CONTENT = {
         desc: "أصمّم وأبني مسارات n8n ووكلاء ذكاء اصطناعي يردّوا على العملاء بالعربية والإنجليزية، يؤهّلوا الليدز، ويربطوا متجرك أو نظام الـ ERP بواتساب والبريد وقواعد البيانات بدون تدخّل يدوي.",
         statNum: "24/7",
         statLabel: "تشغيل آلي مستمر بالعربية والإنجليزية",
-        hint: "{ مرّر المؤشر على أي عقدة أو اضغط تشغيل المسار لمشاهدة التنفيذ المباشر }",
-        runBtn: "تشغيل المسار"
+        hint: "{ مرّر المؤشر على أي عقدة أو اختر سيناريو بالأسفل لتتبّع المسار }"
       },
       console: {
         title: "طرفية إسلام التفاعلية",
@@ -112,8 +111,9 @@ window.SITE_CONTENT = {
         pill: "المسار الهندسي والشهادات الموثّقة"
       },
       contact: {
-        title: "عندك فكرة أو نظام عاوز تبنيه أو تؤتمته؟ خلّينا نبدأ صح.",
-        desc: "سواء كنت محتاج منصة SaaS متكاملة، مسار أتمتة n8n ووكيل AI مرتبط ببيانات شركتك، أو مهندس Full-Stack ينضم لفريقك — ابعتلي التفاصيل ونتكلم مباشرة.",
+        title: "عندك فكرة أو نظام عاوز تبنيه أو تؤتمته؟",
+        desc: "استكشف المشاريع المنجزة ونظام الأتمتة بالأسفل — ووسائل التواصل المباشر هتتفعل قريباً.",
+        pausedNote: "وسائل التواصل المباشر مخفية مؤقتاً",
         whatsappBtn: "راسلني على واتساب",
         briefBtn: "أرسل تفاصيل مشروعك",
         copyEmail: "نسخ البريد الإلكتروني",
@@ -188,7 +188,7 @@ window.SITE_CONTENT = {
       },
       services: {
         pill: "What I Build",
-        cta: "Request Service"
+        cta: "View Projects"
       },
       auto: {
         pill: "AI Agents & n8n Automation",
@@ -196,8 +196,7 @@ window.SITE_CONTENT = {
         desc: "I design self-hosted n8n workflows and RAG-backed AI agents that answer customers in Arabic and English, qualify leads, and sync orders between WhatsApp, your storefront, CRM, and ERP.",
         statNum: "24/7",
         statLabel: "Automated ops in Arabic & English",
-        hint: "{ Hover any node or click Run Flow to watch the live execution }",
-        runBtn: "Run Flow"
+        hint: "{ Hover any node or pick a use case below to trace the live flow }"
       },
       console: {
         title: "Islam's Interactive Console",
@@ -243,8 +242,9 @@ window.SITE_CONTENT = {
         pill: "Experience, Education & Certifications"
       },
       contact: {
-        title: "Have a product or workflow to build or automate? Let's ship it right.",
-        desc: "Whether you need a multi-tenant SaaS platform, a self-hosted n8n AI workflow connected to your data, or a Full-Stack AI Engineer for your team, send me the details and let's talk.",
+        title: "Have a product or workflow to build or automate?",
+        desc: "Explore the shipped systems and live automation flow above — direct contact channels will be re-enabled shortly.",
+        pausedNote: "Direct contact channels temporarily hidden",
         whatsappBtn: "Message on WhatsApp",
         briefBtn: "Send Project Brief",
         copyEmail: "Copy Email",

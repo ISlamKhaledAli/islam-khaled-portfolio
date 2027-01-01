@@ -23,9 +23,9 @@
 
   <script>document.documentElement.classList.add('js');</script>
 
-  <link rel="stylesheet" href="assets/css/tokens.css?v=2027g">
-  <link rel="stylesheet" href="assets/css/base.css?v=2027g">
-  <link rel="stylesheet" href="assets/css/style.css?v=2027g">
+  <link rel="stylesheet" href="assets/css/tokens.css?v=2027h">
+  <link rel="stylesheet" href="assets/css/base.css?v=2027h">
+  <link rel="stylesheet" href="assets/css/style.css?v=2027h">
 
   <noscript>
     <style>
@@ -455,18 +455,12 @@
 
         <p class="auto-hint" data-i18n="auto.hint">{ مرّر على أي عقدة أو اختر سيناريو بالأسفل لتتبّع المسار }</p>
 
-        <!-- Interactive Live n8n Node Graph Canvas -->
+        <!-- Live n8n Node Graph Canvas -->
         <div class="n8n-canvas" id="n8nCanvas" data-reveal="up" role="region" aria-label="Interactive n8n Workflow Diagram">
-          <div class="n8n-topbar">
-            <div class="n8n-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-            <span class="n8n-file" aria-hidden="true">n8n / production-agent.json</span>
-            <div class="n8n-top-controls">
-              <button type="button" class="n8n-run-btn" id="n8nRunBtn">
-                <svg class="ico" aria-hidden="true"><use href="#i-play"/></svg>
-                <span data-i18n="auto.runBtn">تشغيل المسار</span>
-              </button>
-              <span class="n8n-badge" id="n8nStatusBadge"><i class="n8n-live-dot"></i><span id="n8nStatusTxt">LIVE</span></span>
-            </div>
+          <div class="n8n-topbar" aria-hidden="true">
+            <div class="n8n-dots"><span></span><span></span><span></span></div>
+            <span class="n8n-file">n8n / production-agent.json</span>
+            <span class="n8n-badge"><i class="n8n-live-dot"></i><span>LIVE</span></span>
           </div>
 
           <div class="n8n-stage" id="n8nStage">
@@ -529,12 +523,6 @@
             <span class="n8n-tt-tag" id="n8nTtTag">NODE</span>
             <strong class="n8n-tt-title" id="n8nTtTitle"></strong>
             <p class="n8n-tt-desc" id="n8nTtDesc"></p>
-            <div class="n8n-trace" id="n8nTrace" aria-hidden="true">
-              <span class="trace-step" data-step="1"></span>
-              <span class="trace-step" data-step="2"></span>
-              <span class="trace-step" data-step="3"></span>
-              <span class="trace-step" data-step="4"></span>
-            </div>
           </div>
         </div>
 
@@ -666,9 +654,9 @@
               </div>
             </dl>
             <div class="status-actions">
-              <a href="https://wa.me/201097782965" target="_blank" rel="noopener noreferrer" class="btn btn-primary status-btn">
-                <svg class="ico" aria-hidden="true"><use href="#i-send"/></svg>
-                <span data-i18n="contact.whatsappBtn">راسلني على واتساب</span>
+              <a href="#work" class="btn btn-primary status-btn">
+                <span data-i18n="hero.ctaPrimary">استكشف أعمالي</span>
+                <svg class="ico ico-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
               </a>
               <a href="assets/Islam-Khaled-CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost status-btn">
                 <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
@@ -691,25 +679,10 @@
         <p class="contact-desc" data-i18n="contact.desc"></p>
 
         <div class="contact-primary-row">
-          <a href="https://wa.me/201097782965" target="_blank" rel="noopener noreferrer" class="btn btn-primary wa-btn magnetic">
-            <svg class="ico" aria-hidden="true"><use href="#i-send"/></svg>
-            <span data-i18n="contact.whatsappBtn">راسلني على واتساب</span>
-          </a>
-          <button type="button" class="btn btn-ghost wa-btn-ghost magnetic" id="openBriefBtn">
-            <svg class="ico" aria-hidden="true"><use href="#i-brief"/></svg>
-            <span data-i18n="contact.briefBtn">أرسل تفاصيل مشروعك</span>
-          </button>
+          <div class="sec-pill contact-note-pill" data-i18n="contact.pausedNote">وسائل التواصل المباشر مخفية مؤقتاً</div>
         </div>
 
         <div class="contact-links">
-          <button type="button" class="chip-btn" id="copyEmailBtn">
-            <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>
-            <span id="copyEmailLabel" data-i18n="contact.copyEmail">نسخ البريد الإلكتروني</span>
-          </button>
-          <a href="https://www.linkedin.com/in/islam-khaled-36985a338/" target="_blank" rel="noopener noreferrer" class="chip-btn">
-            <svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg>
-            <span>LinkedIn</span>
-          </a>
           <a href="https://github.com/ISlamKhaledAli" target="_blank" rel="noopener noreferrer" class="chip-btn">
             <svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>
             <span>GitHub</span>
@@ -824,46 +797,7 @@
     </div>
   </div>
 
-  <!-- MODAL 3: PROJECT BRIEF COMPOSER -->
-  <div class="modal brief-modal" id="briefModal" role="dialog" aria-modal="true" aria-labelledby="briefTitle" hidden>
-    <div class="lb-backdrop" data-close="briefModal"></div>
-    <div class="brief-shell">
-      <div class="brief-head">
-        <div>
-          <h3 id="briefTitle" data-i18n="modalBrief.title">أرسل تفاصيل مشروعك</h3>
-          <p class="brief-sub" data-i18n="modalBrief.sub"></p>
-        </div>
-        <button type="button" class="icon-circle" data-close="briefModal" aria-label="إغلاق">
-          <svg class="ico" aria-hidden="true"><use href="#i-close"/></svg>
-        </button>
-      </div>
-      <form class="brief-form" id="briefForm" novalidate>
-        <div class="field">
-          <label for="briefName" data-i18n="modalBrief.name">اسمك أو اسم الشركة</label>
-          <input type="text" id="briefName" name="name" required autocomplete="name">
-        </div>
-        <div class="field">
-          <label for="briefType" data-i18n="modalBrief.type">نوع المشروع</label>
-          <select id="briefType" name="type"></select>
-        </div>
-        <div class="field">
-          <label for="briefDetails" data-i18n="modalBrief.details">نبذة مختصرة عن الفكرة والأهداف</label>
-          <textarea id="briefDetails" name="details" rows="4" required></textarea>
-        </div>
-        <p class="form-err" id="briefErr" role="alert" hidden></p>
-        <div class="brief-actions">
-          <button type="submit" class="btn btn-primary" data-channel="wa">
-            <svg class="ico" aria-hidden="true"><use href="#i-send"/></svg>
-            <span data-i18n="modalBrief.sendWa">إرسال عبر واتساب</span>
-          </button>
-          <button type="button" class="btn btn-ghost" id="briefMailBtn">
-            <svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>
-            <span data-i18n="modalBrief.sendMail">إرسال عبر البريد</span>
-          </button>
-        </div>
-      </form>
-    </div>
-  </div>
+  <!-- Direct contact brief modal temporarily removed -->
 
   <!-- MODAL 4: COMMAND PALETTE (Ctrl+K) -->
   <div class="modal cmd-modal" id="cmdModal" role="dialog" aria-modal="true" aria-label="لوحة الأوامر السريعة" hidden>
@@ -881,7 +815,7 @@
   <!-- Top-Center Non-Blocking Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="assets/js/content.js?v=2027g" defer></script>
-  <script src="assets/js/main.js?v=2027g" defer></script>
+  <script src="assets/js/content.js?v=2027h" defer></script>
+  <script src="assets/js/main.js?v=2027h" defer></script>
 </body>
 </html>

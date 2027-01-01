@@ -3073,11 +3073,11 @@ html.js .crc.on .crc-cap {
   margin-block-start: 28px;
 }
 
-.wa-btn,
-.wa-btn-ghost {
-  height: 58px;
-  padding: 0 32px;
-  font-size: 16px;
+.contact-note-pill {
+  font-size: 14px;
+  padding: 10px 22px;
+  color: var(--ink-strong);
+  border-color: var(--line-accent);
 }
 
 .contact-links {
@@ -3717,11 +3717,10 @@ html.js .crc.on .crc-cap {
     display: none;
   }
 
-  /* Dedicated Mobile n8n Vertical Flow Pipeline (Connected Tree + Branches) */
   .n8n-stage {
     aspect-ratio: auto;
     min-height: 0;
-    padding: 20px 14px 22px;
+    padding: 18px 10px 20px;
   }
 
   .n8n-wires {
@@ -3781,8 +3780,9 @@ html.js .crc.on .crc-cap {
 
   .n8n-node.is-sub .n8n-node-label,
   .n8n-node.is-out .n8n-node-label {
-    font-size: 11px;
+    font-size: 10.5px;
     white-space: normal;
+    overflow-wrap: break-word;
     line-height: 1.25;
   }
 
@@ -3849,8 +3849,8 @@ html.js .crc.on .crc-cap {
     opacity: 0.95;
   }
 
-  /* Sub-nodes vertical ticks up to horizontal rail */
-  .n8n-node.is-sub::before {
+  /* Sub-nodes: vertical tick ONLY when active; half-rails ONLY for connected side nodes! */
+  .n8n-node.is-sub.is-active::before {
     display: block !important;
     width: 2px;
     height: 13px;
@@ -3862,24 +3862,36 @@ html.js .crc.on .crc-cap {
     background: linear-gradient(180deg, var(--line-2) 0%, var(--accent-2) 50%, var(--line-2) 100%);
     background-size: 100% 220%;
     animation: mobileFlowUp 1.5s linear infinite 0.2s;
-    opacity: 0.9;
+    opacity: 0.92;
   }
 
-  /* Sub-node horizontal rail spanning col-1 center to col-3 center */
-  .n8n-node[data-node-id="memory"]::after {
+  .n8n-node[data-node-id="llm"].is-active::after {
     display: block !important;
     height: 2px;
-    width: calc(200% + 18px);
+    width: calc(100% + 10px);
     top: -14px;
     bottom: auto;
     left: 50%;
     right: auto;
-    transform: translateX(-50%);
+    transform: none;
     animation: mobileRailPulse 1.8s ease-in-out infinite;
-    opacity: 0.85;
+    opacity: 0.9;
   }
 
-  /* Router top stem from middle sub-node & bottom stem to output rail */
+  .n8n-node[data-node-id="tools"].is-active::after {
+    display: block !important;
+    height: 2px;
+    width: calc(100% + 10px);
+    top: -14px;
+    bottom: auto;
+    right: 50%;
+    left: auto;
+    transform: none;
+    animation: mobileRailPulse 1.8s ease-in-out infinite 0.25s;
+    opacity: 0.9;
+  }
+
+  /* Router top stem from Row 3 rail & bottom stem to Row 5 rail */
   .n8n-node[data-node-id="router"]::before {
     display: block !important;
     width: 2px;
@@ -3910,8 +3922,8 @@ html.js .crc.on .crc-cap {
     opacity: 0.95;
   }
 
-  /* Output nodes vertical ticks up to horizontal fork rail */
-  .n8n-node.is-out::before {
+  /* Output nodes: vertical tick & connecting half-rail ONLY appear when connected (is-active)! */
+  .n8n-node.is-out.is-active::before {
     display: block !important;
     width: 2px;
     height: 13px;
@@ -3923,28 +3935,38 @@ html.js .crc.on .crc-cap {
     background: linear-gradient(180deg, var(--line-2) 0%, var(--accent-2) 50%, var(--line-2) 100%);
     background-size: 100% 220%;
     animation: mobileFlowDown 1.45s linear infinite 1.1s;
-    opacity: 0.9;
+    opacity: 0.92;
   }
 
-  .n8n-node[data-node-id="reply"]::after {
+  .n8n-node[data-node-id="crm"].is-active::after {
     display: block !important;
     height: 2px;
-    width: calc(200% + 18px);
+    width: calc(100% + 10px);
     top: -14px;
     bottom: auto;
     left: 50%;
     right: auto;
-    transform: translateX(-50%);
+    transform: none;
+    animation: mobileRailPulse 1.8s ease-in-out infinite 0.3s;
+    opacity: 0.9;
+  }
+
+  .n8n-node[data-node-id="erp"].is-active::after {
+    display: block !important;
+    height: 2px;
+    width: calc(100% + 10px);
+    top: -14px;
+    bottom: auto;
+    right: 50%;
+    left: auto;
+    transform: none;
     animation: mobileRailPulse 1.8s ease-in-out infinite 0.5s;
-    opacity: 0.85;
+    opacity: 0.9;
   }
 
   .n8n-node.is-dim::before,
   .n8n-node.is-dim::after {
-    background: var(--line-2);
-    animation: none;
-    box-shadow: none;
-    opacity: 0.25;
+    display: none !important;
   }
 
   /* Keep 2x2 compact tap grid for use-case preset cards on mobile */
